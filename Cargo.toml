@@ -2,6 +2,11 @@
 name = "is-screen-sharing"
 version = "0.1.0"
 edition = "2024"
+description = "Detect whether the screen is being shared or captured"
+license = "MIT"
+repository = "https://github.com/pleahmacaka/is-screen-sharing"
+keywords = ["screen-sharing", "screen-capture", "privacy", "windows"]
+categories = ["os::windows-apis"]
 
 [dependencies]
 
